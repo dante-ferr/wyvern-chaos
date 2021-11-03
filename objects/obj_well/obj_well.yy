@@ -1,0 +1,43 @@
+{
+  "spriteId": {
+    "name": "spr_well",
+    "path": "sprites/spr_well/spr_well.yy",
+  },
+  "solid": false,
+  "visible": true,
+  "spriteMaskId": {
+    "name": "spr_well_mask",
+    "path": "sprites/spr_well_mask/spr_well_mask.yy",
+  },
+  "persistent": false,
+  "parentObjectId": {
+    "name": "obj_obstacles_dad",
+    "path": "objects/obj_obstacles_dad/obj_obstacles_dad.yy",
+  },
+  "physicsObject": false,
+  "physicsSensor": false,
+  "physicsShape": 1,
+  "physicsGroup": 1,
+  "physicsDensity": 0.5,
+  "physicsRestitution": 0.1,
+  "physicsLinearDamping": 0.1,
+  "physicsAngularDamping": 0.1,
+  "physicsFriction": 0.2,
+  "physicsStartAwake": true,
+  "physicsKinematic": false,
+  "physicsShapePoints": [],
+  "eventList": [
+    {"isDnD":false,"eventNum":0,"eventType":0,"collisionObjectId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMEvent",},
+    {"isDnD":false,"eventNum":0,"eventType":3,"collisionObjectId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMEvent",},
+  ],
+  "properties": [],
+  "overriddenProperties": [],
+  "parent": {
+    "name": "WELL",
+    "path": "folders/Objects/OBSTACLE SYSTEM/OBSTACLES/WELL.yy",
+  },
+  "resourceVersion": "1.0",
+  "name": "obj_well",
+  "tags": [],
+  "resourceType": "GMObject",
+}

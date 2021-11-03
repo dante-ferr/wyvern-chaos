@@ -1,0 +1,1 @@
+if (follower_obstacle = true && eliminate_from_spbm = true) global.simultaneous_pb --

@@ -1,0 +1,163 @@
+{
+  "bboxMode": 2,
+  "collisionKind": 1,
+  "type": 0,
+  "origin": 4,
+  "preMultiplyAlpha": false,
+  "edgeFiltering": false,
+  "collisionTolerance": 0,
+  "swfPrecision": 2.525,
+  "bbox_left": 4,
+  "bbox_right": 21,
+  "bbox_top": 5,
+  "bbox_bottom": 28,
+  "HTile": false,
+  "VTile": false,
+  "For3D": false,
+  "width": 29,
+  "height": 35,
+  "textureGroupId": {
+    "name": "Default",
+    "path": "texturegroups/Default",
+  },
+  "swatchColours": null,
+  "gridX": 0,
+  "gridY": 0,
+  "frames": [
+    {"compositeImage":{"FrameId":{"name":"c9db490b-4a27-4a4a-97d6-ab9562b65aa3","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"c9db490b-4a27-4a4a-97d6-ab9562b65aa3","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"c9db490b-4a27-4a4a-97d6-ab9562b65aa3","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"ef070d88-61cc-4150-8a14-9f86e7b3a9a1","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"ef070d88-61cc-4150-8a14-9f86e7b3a9a1","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"ef070d88-61cc-4150-8a14-9f86e7b3a9a1","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"c459fca0-3239-4f5f-a58b-cf3b4958ae47","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"c459fca0-3239-4f5f-a58b-cf3b4958ae47","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"c459fca0-3239-4f5f-a58b-cf3b4958ae47","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"164563d0-9aeb-447c-819f-40cecb1f7968","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"164563d0-9aeb-447c-819f-40cecb1f7968","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"164563d0-9aeb-447c-819f-40cecb1f7968","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"62d2d698-05bc-4f38-88e0-efacfc19fc5b","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"62d2d698-05bc-4f38-88e0-efacfc19fc5b","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"62d2d698-05bc-4f38-88e0-efacfc19fc5b","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"b9619d85-4688-4fee-93d2-8eabf17938b8","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"b9619d85-4688-4fee-93d2-8eabf17938b8","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"b9619d85-4688-4fee-93d2-8eabf17938b8","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"03d8065c-9e11-45bf-88bf-72ff315a82b8","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"03d8065c-9e11-45bf-88bf-72ff315a82b8","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"03d8065c-9e11-45bf-88bf-72ff315a82b8","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"53d0b780-2dfc-447f-8aa8-058307aa6964","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"53d0b780-2dfc-447f-8aa8-058307aa6964","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"53d0b780-2dfc-447f-8aa8-058307aa6964","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"a8fa2687-e920-47d9-9637-25c95b50105e","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"a8fa2687-e920-47d9-9637-25c95b50105e","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"a8fa2687-e920-47d9-9637-25c95b50105e","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"e4920fb7-ed25-41f1-94eb-77551ccc402c","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"e4920fb7-ed25-41f1-94eb-77551ccc402c","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"e4920fb7-ed25-41f1-94eb-77551ccc402c","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"c8dc4403-f42f-44d0-b77f-4f3344795827","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"c8dc4403-f42f-44d0-b77f-4f3344795827","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"c8dc4403-f42f-44d0-b77f-4f3344795827","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"dde4142e-bbf7-41e4-a522-96cf0605d2f9","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"dde4142e-bbf7-41e4-a522-96cf0605d2f9","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"dde4142e-bbf7-41e4-a522-96cf0605d2f9","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"7076e649-932d-46f9-9ec9-36efe8be58e5","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"7076e649-932d-46f9-9ec9-36efe8be58e5","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"7076e649-932d-46f9-9ec9-36efe8be58e5","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"cbba9cf7-3fc6-44e0-8af2-7b5ed6b8478c","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"cbba9cf7-3fc6-44e0-8af2-7b5ed6b8478c","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"cbba9cf7-3fc6-44e0-8af2-7b5ed6b8478c","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"b8ea3c0b-4985-4f2d-88a8-0eb70db95e41","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"b8ea3c0b-4985-4f2d-88a8-0eb70db95e41","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"b8ea3c0b-4985-4f2d-88a8-0eb70db95e41","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"da205c01-a3be-4057-b5c4-1bb922d64422","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"da205c01-a3be-4057-b5c4-1bb922d64422","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"da205c01-a3be-4057-b5c4-1bb922d64422","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"0ca8e3e0-809b-4c56-aff9-4f34bf1c2add","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"0ca8e3e0-809b-4c56-aff9-4f34bf1c2add","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"0ca8e3e0-809b-4c56-aff9-4f34bf1c2add","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"cc332735-0b5c-4090-a869-04f3dc6f7c08","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"cc332735-0b5c-4090-a869-04f3dc6f7c08","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"cc332735-0b5c-4090-a869-04f3dc6f7c08","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"ba0bea53-6d35-4940-8a50-7cd687a08199","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"ba0bea53-6d35-4940-8a50-7cd687a08199","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"ba0bea53-6d35-4940-8a50-7cd687a08199","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"a6f7e8ae-18d3-4326-b413-ac5c67d270d7","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"a6f7e8ae-18d3-4326-b413-ac5c67d270d7","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"a6f7e8ae-18d3-4326-b413-ac5c67d270d7","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"760450b4-5d31-4dda-9b63-338eb6aa98af","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"760450b4-5d31-4dda-9b63-338eb6aa98af","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"760450b4-5d31-4dda-9b63-338eb6aa98af","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"1062dd70-5eaf-4479-9f4f-62c39439349a","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"1062dd70-5eaf-4479-9f4f-62c39439349a","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"LayerId":{"name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","name":"1062dd70-5eaf-4479-9f4f-62c39439349a","tags":[],"resourceType":"GMSpriteFrame",},
+  ],
+  "sequence": {
+    "spriteId": {"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},
+    "timeUnits": 1,
+    "playback": 1,
+    "playbackSpeed": 10.0,
+    "playbackSpeedType": 0,
+    "autoRecord": true,
+    "volume": 1.0,
+    "length": 22.0,
+    "events": {"Keyframes":[],"resourceVersion":"1.0","resourceType":"KeyframeStore<MessageEventKeyframe>",},
+    "moments": {"Keyframes":[],"resourceVersion":"1.0","resourceType":"KeyframeStore<MomentsEventKeyframe>",},
+    "tracks": [
+      {"name":"frames","spriteId":null,"keyframes":{"Keyframes":[
+            {"id":"ab87ef72-4026-47aa-ad6a-3e8f7f822ccc","Key":0.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"c9db490b-4a27-4a4a-97d6-ab9562b65aa3","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"1fdb1e8f-dea7-4d83-8788-e5fe8c2f84aa","Key":1.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"ef070d88-61cc-4150-8a14-9f86e7b3a9a1","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"8b8f6809-9133-473f-879f-861528070427","Key":2.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"c459fca0-3239-4f5f-a58b-cf3b4958ae47","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"4f8e006c-0192-4484-8ca0-64402e07aa9d","Key":3.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"164563d0-9aeb-447c-819f-40cecb1f7968","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"64d1b095-7310-4009-8741-15d2d06d8ed8","Key":4.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"62d2d698-05bc-4f38-88e0-efacfc19fc5b","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"ee8afa30-69c2-44a8-800b-c08faa2c1588","Key":5.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"b9619d85-4688-4fee-93d2-8eabf17938b8","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"6ea3dab6-5092-4208-b474-b6cb8425c867","Key":6.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"03d8065c-9e11-45bf-88bf-72ff315a82b8","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"7d3ac444-9ec2-4e86-ade2-9795a75f880e","Key":7.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"53d0b780-2dfc-447f-8aa8-058307aa6964","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"ecc376f0-6dd3-415c-a9da-495de66d2884","Key":8.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"a8fa2687-e920-47d9-9637-25c95b50105e","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"070b42cd-05a7-469c-83d2-ec7798844c8c","Key":9.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"e4920fb7-ed25-41f1-94eb-77551ccc402c","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"7bca87f8-a887-45cd-9bab-7bfe71eb27c2","Key":10.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"c8dc4403-f42f-44d0-b77f-4f3344795827","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"4ef9be5d-71b9-4230-8a2d-ac4aac8760d0","Key":11.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"dde4142e-bbf7-41e4-a522-96cf0605d2f9","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"ca989b35-e3bc-4c45-ba41-3aaa8cedaaad","Key":12.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"7076e649-932d-46f9-9ec9-36efe8be58e5","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"42c56c5e-b3b5-45df-a21b-b7b99e6934f4","Key":13.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"cbba9cf7-3fc6-44e0-8af2-7b5ed6b8478c","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"14911bed-f450-41cd-8b60-08422926aafe","Key":14.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"b8ea3c0b-4985-4f2d-88a8-0eb70db95e41","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"5560b5d9-6212-4fee-9264-b6a2a5e8a070","Key":15.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"da205c01-a3be-4057-b5c4-1bb922d64422","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"254fd546-0c09-4fd3-9099-bf4b527a47e6","Key":16.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"0ca8e3e0-809b-4c56-aff9-4f34bf1c2add","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"1d692249-2fe2-4641-be0a-0db3af0dc06d","Key":17.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"cc332735-0b5c-4090-a869-04f3dc6f7c08","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"502bc5dd-166d-497c-9120-19b5879b8874","Key":18.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"ba0bea53-6d35-4940-8a50-7cd687a08199","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"8ea74c82-e61a-455b-a05d-b297ca7dc5a7","Key":19.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"a6f7e8ae-18d3-4326-b413-ac5c67d270d7","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"a008c5e5-dd00-42c1-91ec-93d4a28ec10f","Key":20.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"760450b4-5d31-4dda-9b63-338eb6aa98af","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"33ec93b3-c655-4664-a122-c7ea46b71090","Key":21.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"1062dd70-5eaf-4479-9f4f-62c39439349a","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+          ],"resourceVersion":"1.0","resourceType":"KeyframeStore<SpriteFrameKeyframe>",},"trackColour":0,"inheritsTrackColour":true,"builtinName":0,"traits":0,"interpolation":1,"tracks":[],"events":[],"isCreationTrack":false,"resourceVersion":"1.0","tags":[],"resourceType":"GMSpriteFramesTrack","modifiers":[],},
+    ],
+    "visibleRange": null,
+    "lockOrigin": false,
+    "showBackdrop": true,
+    "showBackdropImage": false,
+    "backdropImagePath": "",
+    "backdropImageOpacity": 0.5,
+    "backdropWidth": 1366,
+    "backdropHeight": 768,
+    "backdropXOffset": 0.0,
+    "backdropYOffset": 0.0,
+    "xorigin": 14,
+    "yorigin": 17,
+    "eventToFunction": {},
+    "eventStubScript": null,
+    "parent": {"name":"spr_cactus_monster","path":"sprites/spr_cactus_monster/spr_cactus_monster.yy",},
+    "resourceVersion": "1.3",
+    "name": "spr_cactus_monster",
+    "tags": [],
+    "resourceType": "GMSequence",
+  },
+  "layers": [
+    {"visible":true,"isLocked":false,"blendMode":0,"opacity":100.0,"displayName":"default","resourceVersion":"1.0","name":"83b812b3-f73a-47c0-bcab-752fbea2ce51","tags":[],"resourceType":"GMImageLayer",},
+  ],
+  "nineSlice": null,
+  "parent": {
+    "name": "Sprites",
+    "path": "folders/Sprites.yy",
+  },
+  "resourceVersion": "1.0",
+  "name": "spr_cactus_monster",
+  "tags": [],
+  "resourceType": "GMSprite",
+}

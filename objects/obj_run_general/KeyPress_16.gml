@@ -1,0 +1,1 @@
+global.draw_p = !global.draw_p

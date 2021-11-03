@@ -1,0 +1,37 @@
+X
+	The array X is for the zones inside "zones" ds list.
+		
+Y
+	ZONE
+	0 -> Zone name
+	1 -> Region (0 - fields, 1 - caves, 2 - desert)
+	2 -> Am I a main zone? (default false)
+		
+	WALLS
+	0 -> First wall frame
+	1 -> Last wall frame
+	2 -> Wall create chance
+	3 -> Wall abort chance
+		
+	OBSTACLES
+	0 -> Obstacles objects list
+	1 -> Obstacles spawn chance
+	
+Later, I will probably make a list with all zone variables.
+
+//Obstacles with hspd
+obs_with_hspd = nuo_grid([obj_bee, obj_pigeon, obj_bat, obj_gargoyle], -1)
+
+/*//Ground obstacles
+ground_obs = ds_list_create()
+ds_list_add(ground_obs, obj_well)*/
+
+//Wall obstacles
+wall_obs = ds_list_create()
+ds_list_add(wall_obs, obj_wall_obstacles)
+
+//Static obstacles
+static_obs = nuo_grid([obj_thorns_balloon, obj_lava_stone_hole, obj_well], 0)
+static_obs[# 0, 1] = "random"
+static_obs[# 1, 1] = global.floor_y
+static_obs[# 2, 1] = global.floor_y

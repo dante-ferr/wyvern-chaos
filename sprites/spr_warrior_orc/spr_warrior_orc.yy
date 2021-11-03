@@ -1,0 +1,175 @@
+{
+  "bboxMode": 2,
+  "collisionKind": 1,
+  "type": 0,
+  "origin": 4,
+  "preMultiplyAlpha": false,
+  "edgeFiltering": false,
+  "collisionTolerance": 0,
+  "swfPrecision": 2.525,
+  "bbox_left": 13,
+  "bbox_right": 31,
+  "bbox_top": 18,
+  "bbox_bottom": 48,
+  "HTile": false,
+  "VTile": false,
+  "For3D": false,
+  "width": 52,
+  "height": 52,
+  "textureGroupId": {
+    "name": "Default",
+    "path": "texturegroups/Default",
+  },
+  "swatchColours": null,
+  "gridX": 0,
+  "gridY": 0,
+  "frames": [
+    {"compositeImage":{"FrameId":{"name":"41f89be8-a210-419b-bc8c-e4460edb08b1","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"41f89be8-a210-419b-bc8c-e4460edb08b1","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"41f89be8-a210-419b-bc8c-e4460edb08b1","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"f20f3a70-342d-48d7-b824-ca3bbe556e31","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"f20f3a70-342d-48d7-b824-ca3bbe556e31","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"f20f3a70-342d-48d7-b824-ca3bbe556e31","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"80ef23e3-7b07-4235-9691-a791106e4e65","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"80ef23e3-7b07-4235-9691-a791106e4e65","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"80ef23e3-7b07-4235-9691-a791106e4e65","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"b75e0288-9053-4c3f-b502-90828e4eba30","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"b75e0288-9053-4c3f-b502-90828e4eba30","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"b75e0288-9053-4c3f-b502-90828e4eba30","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"f3b4bf03-5067-4694-a7ce-a73c43aedf3b","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"f3b4bf03-5067-4694-a7ce-a73c43aedf3b","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"f3b4bf03-5067-4694-a7ce-a73c43aedf3b","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"c146b1bb-fa86-459d-91f1-c887d8144a64","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"c146b1bb-fa86-459d-91f1-c887d8144a64","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"c146b1bb-fa86-459d-91f1-c887d8144a64","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"d4758f68-4b93-4072-b480-5a18f11ac135","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"d4758f68-4b93-4072-b480-5a18f11ac135","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"d4758f68-4b93-4072-b480-5a18f11ac135","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"72ac6344-6090-4fdb-9bdd-9f25039e7aca","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"72ac6344-6090-4fdb-9bdd-9f25039e7aca","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"72ac6344-6090-4fdb-9bdd-9f25039e7aca","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"54df6d83-0aa2-4042-a3ad-c506cb384e17","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"54df6d83-0aa2-4042-a3ad-c506cb384e17","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"54df6d83-0aa2-4042-a3ad-c506cb384e17","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"5fb145fd-1990-4beb-bb5a-1de142040437","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"5fb145fd-1990-4beb-bb5a-1de142040437","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"5fb145fd-1990-4beb-bb5a-1de142040437","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"15ba3942-7f2f-4499-8ff3-0068851ee218","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"15ba3942-7f2f-4499-8ff3-0068851ee218","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"15ba3942-7f2f-4499-8ff3-0068851ee218","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"396e4cef-c3cd-4233-8024-8ff1db83c8a3","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"396e4cef-c3cd-4233-8024-8ff1db83c8a3","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"396e4cef-c3cd-4233-8024-8ff1db83c8a3","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"68a92870-9f84-4306-ac9c-a5a042cbf67d","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"68a92870-9f84-4306-ac9c-a5a042cbf67d","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"68a92870-9f84-4306-ac9c-a5a042cbf67d","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"afec5bf0-bf7e-4587-bfcd-259edf36de6f","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"afec5bf0-bf7e-4587-bfcd-259edf36de6f","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"afec5bf0-bf7e-4587-bfcd-259edf36de6f","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"c9287bb9-31b2-4919-8d0c-b3adeeecbb2a","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"c9287bb9-31b2-4919-8d0c-b3adeeecbb2a","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"c9287bb9-31b2-4919-8d0c-b3adeeecbb2a","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"1ac0edd3-a862-4457-b5e7-b90a105873e7","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"1ac0edd3-a862-4457-b5e7-b90a105873e7","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"1ac0edd3-a862-4457-b5e7-b90a105873e7","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"9b30180e-ee5e-461b-b527-199dccab49f0","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"9b30180e-ee5e-461b-b527-199dccab49f0","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"9b30180e-ee5e-461b-b527-199dccab49f0","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"04d107ca-6947-48fd-a92c-a722a4c6f448","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"04d107ca-6947-48fd-a92c-a722a4c6f448","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"04d107ca-6947-48fd-a92c-a722a4c6f448","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"147095d9-a43a-4a34-bef2-ac8f06a9e1b4","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"147095d9-a43a-4a34-bef2-ac8f06a9e1b4","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"147095d9-a43a-4a34-bef2-ac8f06a9e1b4","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"fb00fbf3-290a-4630-b594-7fdde2e18059","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"fb00fbf3-290a-4630-b594-7fdde2e18059","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"fb00fbf3-290a-4630-b594-7fdde2e18059","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"ebd6ebf8-7e6b-4ac1-a47c-2f396b552080","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"ebd6ebf8-7e6b-4ac1-a47c-2f396b552080","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"ebd6ebf8-7e6b-4ac1-a47c-2f396b552080","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"fdd5955e-f750-43f4-a16b-914c559492ca","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"fdd5955e-f750-43f4-a16b-914c559492ca","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"fdd5955e-f750-43f4-a16b-914c559492ca","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"e152c791-9ff3-4337-a7e2-224a25472f76","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"e152c791-9ff3-4337-a7e2-224a25472f76","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"e152c791-9ff3-4337-a7e2-224a25472f76","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"d48dae76-6740-46cc-9155-13f76a4c7247","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"d48dae76-6740-46cc-9155-13f76a4c7247","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"d48dae76-6740-46cc-9155-13f76a4c7247","tags":[],"resourceType":"GMSpriteFrame",},
+    {"compositeImage":{"FrameId":{"name":"9c7499d1-22dd-4331-a251-4e5b1cf42120","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":null,"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},"images":[
+        {"FrameId":{"name":"9c7499d1-22dd-4331-a251-4e5b1cf42120","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"LayerId":{"name":"4a793a10-7509-4100-aff0-d45476cc7d78","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMSpriteBitmap",},
+      ],"parent":{"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","name":"9c7499d1-22dd-4331-a251-4e5b1cf42120","tags":[],"resourceType":"GMSpriteFrame",},
+  ],
+  "sequence": {
+    "spriteId": {"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},
+    "timeUnits": 1,
+    "playback": 1,
+    "playbackSpeed": 10.0,
+    "playbackSpeedType": 0,
+    "autoRecord": true,
+    "volume": 1.0,
+    "length": 25.0,
+    "events": {"Keyframes":[],"resourceVersion":"1.0","resourceType":"KeyframeStore<MessageEventKeyframe>",},
+    "moments": {"Keyframes":[],"resourceVersion":"1.0","resourceType":"KeyframeStore<MomentsEventKeyframe>",},
+    "tracks": [
+      {"name":"frames","spriteId":null,"keyframes":{"Keyframes":[
+            {"id":"2423fc2b-5727-4f11-9096-96f73ebd3d4e","Key":0.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"41f89be8-a210-419b-bc8c-e4460edb08b1","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"b7987cb6-ecaf-4d55-a0c1-94af4d7be7af","Key":1.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"f20f3a70-342d-48d7-b824-ca3bbe556e31","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"efa1df85-8c9b-4850-a4bb-0a9f7b83030d","Key":2.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"80ef23e3-7b07-4235-9691-a791106e4e65","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"afff4d31-a5a5-4bb6-80a4-37fe7ab64615","Key":3.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"b75e0288-9053-4c3f-b502-90828e4eba30","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"144ee264-cf87-4414-9157-47903dc253e4","Key":4.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"f3b4bf03-5067-4694-a7ce-a73c43aedf3b","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"2e9a85e5-8199-47dc-81cf-b5d5ff3058bb","Key":5.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"c146b1bb-fa86-459d-91f1-c887d8144a64","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"f20be311-c970-40c7-b203-d8e77f31960b","Key":6.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"d4758f68-4b93-4072-b480-5a18f11ac135","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"14dc2b00-fafe-4385-9421-4454da658408","Key":7.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"72ac6344-6090-4fdb-9bdd-9f25039e7aca","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"8b329055-8f56-49ab-9d10-f2001b491999","Key":8.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"54df6d83-0aa2-4042-a3ad-c506cb384e17","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"ea6ade8b-fcef-43db-95b8-64ed338f05c9","Key":9.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"5fb145fd-1990-4beb-bb5a-1de142040437","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"2bf25ff3-4551-4b3b-8fac-df9f4f6cfd71","Key":10.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"15ba3942-7f2f-4499-8ff3-0068851ee218","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"cd8cd9aa-d076-47af-ba2f-83a44a6fb1db","Key":11.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"396e4cef-c3cd-4233-8024-8ff1db83c8a3","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"543d5058-4c20-46c3-b227-df2ed6c53e31","Key":12.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"68a92870-9f84-4306-ac9c-a5a042cbf67d","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"568c8138-d53f-4aab-bd5d-1631258bcaef","Key":13.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"afec5bf0-bf7e-4587-bfcd-259edf36de6f","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"4eba3d72-88ee-418f-b37e-40bfe16e14a0","Key":14.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"c9287bb9-31b2-4919-8d0c-b3adeeecbb2a","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"b668722a-8241-4265-9699-99e3c48aeafe","Key":15.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"1ac0edd3-a862-4457-b5e7-b90a105873e7","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"9992531e-42e7-4d4c-b961-471a66ac6c12","Key":16.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"9b30180e-ee5e-461b-b527-199dccab49f0","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"6df92e8f-4678-4198-94c0-fc2b08c238f9","Key":17.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"04d107ca-6947-48fd-a92c-a722a4c6f448","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"6a791c16-cde7-4439-a1c1-c80724309b0e","Key":18.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"147095d9-a43a-4a34-bef2-ac8f06a9e1b4","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"dba3bca5-68c8-4102-83a7-8000b5407922","Key":19.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"fb00fbf3-290a-4630-b594-7fdde2e18059","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"1eb7ddcc-887c-4616-ac9e-0d7605125629","Key":20.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"ebd6ebf8-7e6b-4ac1-a47c-2f396b552080","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"4c8fafe5-e840-4762-b370-ff1c889e0fa0","Key":21.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"fdd5955e-f750-43f4-a16b-914c559492ca","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"356a9d39-f659-4063-9a9f-af2e574cd741","Key":22.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"e152c791-9ff3-4337-a7e2-224a25472f76","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"81467d63-f58a-4b21-9396-30870b268280","Key":23.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"d48dae76-6740-46cc-9155-13f76a4c7247","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+            {"id":"d161a3f9-1869-4f46-8436-a584f1350d43","Key":24.0,"Length":1.0,"Stretch":false,"Disabled":false,"IsCreationKey":false,"Channels":{"0":{"Id":{"name":"9c7499d1-22dd-4331-a251-4e5b1cf42120","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},"resourceVersion":"1.0","resourceType":"SpriteFrameKeyframe",},},"resourceVersion":"1.0","resourceType":"Keyframe<SpriteFrameKeyframe>",},
+          ],"resourceVersion":"1.0","resourceType":"KeyframeStore<SpriteFrameKeyframe>",},"trackColour":0,"inheritsTrackColour":true,"builtinName":0,"traits":0,"interpolation":1,"tracks":[],"events":[],"isCreationTrack":false,"resourceVersion":"1.0","tags":[],"resourceType":"GMSpriteFramesTrack","modifiers":[],},
+    ],
+    "visibleRange": null,
+    "lockOrigin": false,
+    "showBackdrop": true,
+    "showBackdropImage": false,
+    "backdropImagePath": "",
+    "backdropImageOpacity": 0.5,
+    "backdropWidth": 1366,
+    "backdropHeight": 768,
+    "backdropXOffset": 0.0,
+    "backdropYOffset": 0.0,
+    "xorigin": 26,
+    "yorigin": 26,
+    "eventToFunction": {},
+    "eventStubScript": null,
+    "parent": {"name":"spr_warrior_orc","path":"sprites/spr_warrior_orc/spr_warrior_orc.yy",},
+    "resourceVersion": "1.3",
+    "name": "spr_warrior_orc",
+    "tags": [],
+    "resourceType": "GMSequence",
+  },
+  "layers": [
+    {"visible":true,"isLocked":false,"blendMode":0,"opacity":100.0,"displayName":"default","resourceVersion":"1.0","name":"4a793a10-7509-4100-aff0-d45476cc7d78","tags":[],"resourceType":"GMImageLayer",},
+  ],
+  "nineSlice": null,
+  "parent": {
+    "name": "Sprites",
+    "path": "folders/Sprites.yy",
+  },
+  "resourceVersion": "1.0",
+  "name": "spr_warrior_orc",
+  "tags": [],
+  "resourceType": "GMSprite",
+}
