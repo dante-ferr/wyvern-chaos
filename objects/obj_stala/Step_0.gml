@@ -1,7 +1,6 @@
-
-
-
 event_inherited()
+
+
 
 randomize()
 

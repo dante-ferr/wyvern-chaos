@@ -5,7 +5,7 @@
     {"id":{"name":"spr_smoke","path":"sprites/spr_smoke/spr_smoke.yy",},"order":49,},
     {"id":{"name":"obj_light_explosion","path":"objects/obj_light_explosion/obj_light_explosion.yy",},"order":3,},
     {"id":{"name":"obj_lava_golem","path":"objects/obj_lava_golem/obj_lava_golem.yy",},"order":0,},
-    {"id":{"name":"get_path_y","path":"scripts/get_path_y/get_path_y.yy",},"order":25,},
+    {"id":{"name":"path_y_from_x","path":"scripts/path_y_from_x/path_y_from_x.yy",},"order":25,},
     {"id":{"name":"spr_scorpion_tail","path":"sprites/spr_scorpion_tail/spr_scorpion_tail.yy",},"order":71,},
     {"id":{"name":"obj_warrior_orc","path":"objects/obj_warrior_orc/obj_warrior_orc.yy",},"order":0,},
     {"id":{"name":"spr_lava_bat","path":"sprites/spr_lava_bat/spr_lava_bat.yy",},"order":67,},

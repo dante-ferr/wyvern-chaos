@@ -1,9 +1,9 @@
 X
-	The array X is for the zones inside "zones" ds list.
+	The array X is for the zone inside "zones" ds list.
 		
 Y
-	ZONE
-	0 -> Zone name
+	zones
+	0 -> zone name
 	1 -> Region (0 - fields, 1 - caves, 2 - desert)
 	2 -> Am I a main zone? (default false)
 		
@@ -17,7 +17,7 @@ Y
 	0 -> Obstacles objects list
 	1 -> Obstacles spawn chance
 	
-Later, I will probably make a list with all zone variables.
+Later, I will probably make a list with all zones variables.
 
 //Obstacles with hspd
 obs_with_hspd = nuo_grid([obj_bee, obj_pigeon, obj_bat, obj_gargoyle], -1)

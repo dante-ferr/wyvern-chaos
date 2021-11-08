@@ -8,7 +8,7 @@ event_inherited()
 following_dragon_hspeed = true
 
 //Speed
-spd = 5
+return_spd = 3
 set_mom_start_speed = true
 
 //Image

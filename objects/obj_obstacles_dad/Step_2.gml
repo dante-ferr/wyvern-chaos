@@ -24,17 +24,21 @@ switch(resistance_type)
 damage_maker = noone
 
 //Returner
-if (returner = true && set_return_characteristics = false)
+/*if (returner = true && set_return_characteristics = false)
 {
 	if (return_to_shooter = true)
 	{
+		var dir = point_direction(x, y, shooter.x, shooter.y)
+		hspd = lengthdir_x(spd, dir)
+		vspd = lengthdir_y(spd, dir)
+		
 		damage_to_obstacle(return_damage)
 		if (target_hit)
 		{
 			instance_destroy()
 		}
 	}
-}
+}*/
 
 //Flash effect
 

@@ -6,6 +6,7 @@ event_inherited()
 hp = 100
 
 //Speed
+return_spd = 8
 weight = .375//.275
 floor_collision = true
 

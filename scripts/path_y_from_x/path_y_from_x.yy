@@ -6,7 +6,7 @@
     "path": "folders/Scripts.yy",
   },
   "resourceVersion": "1.0",
-  "name": "get_path_y",
+  "name": "path_y_from_x",
   "tags": [],
   "resourceType": "GMScript",
 }

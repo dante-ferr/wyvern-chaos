@@ -37,7 +37,7 @@ if (mom = true)
 				son.returner = false
 				
 				var dir_possibilities = [-4.5, 0, 4.5]
-				var len = spd
+				var len = 3
 				var dir = point_direction(x, y, obj_dragon_dad.x, obj_dragon_dad.y) + dir_possibilities[i]
 				son.hspd = lengthdir_x(len, dir)
 				son.vspd = lengthdir_y(len, dir)

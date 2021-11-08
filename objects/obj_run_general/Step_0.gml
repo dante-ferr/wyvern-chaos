@@ -1,19 +1,19 @@
 randomize()
 
-//Zones
+//zones
 
 
 //Room switcher debbug
 if (keyboard_check_pressed(ord("O")))
 {
 	global.current_zone --
-	get_zone_characteristics(global.current_zone)
+	get_zones_info(global.current_zone)
 	room_restart()
 }
 if (keyboard_check_pressed(ord("P")))
 {
 	global.current_zone ++
-	get_zone_characteristics(global.current_zone)
+	get_zones_info(global.current_zone)
 	room_restart()
 }
 

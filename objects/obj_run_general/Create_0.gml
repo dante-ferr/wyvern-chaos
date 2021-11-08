@@ -3,7 +3,7 @@ randomize()
 //End clearing
 function end_clearing()
 {
-	ds_list_destroy(global.zone_name)
+	//ds_list_destroy(global.zones_name)
 	ds_list_destroy(obs_possible_spawn_locations)
 	ds_list_destroy(wall_existence)
 
@@ -60,76 +60,54 @@ for (var i = 0; i < joy_num; i ++)
 #endregion
 
 //////////////////// ZONES ////////////////////
-#region Zones
+#region zones
 
-global.current_zone = 3
-global.zone = array_create(3, -1)//ds_grid_create(zone_number, 8)
+global.current_zone = "Medieval City"
 
-//Zone list
-global.zone_name = ds_list_create()
-ds_list_add(global.zone_name, "Fields", "Orcs Outpost", "Medieval City", "Caves", "Dungeon", "Volcano",
-"Desert", "Pyramid", "Desert City")
+global.zones_names = ["Fields", "Orcs Outpost", "Medieval City", "Caves", "Dungeon", "Volcano",
+"Desert", "Pyramid", "Desert City"]
+
+global.zones = ds_grid_create(array_length(zones_names), 8)
+for (var i = 0; i < array_length(zones_names); i ++)
+{
+	global.zones[# i, 0] = zones_names[i]
+}
 
 //Walls
-global.walls = array_create(4, -1)//ds_grid_create(zone_number, 4)
+global.walls = array_create(4, -1)//ds_grid_create(zones_number, 4)
 
 //Obstacles
-global.obstacles = array_create(2, -1)//ds_grid_create(zone_number, 2)
+global.obstacles = array_create(2, -1)//ds_grid_create(zones_number, 2)
 global.simultaneous_pb_max = 0
 global.simultaneous_pb = 0
 
 obj_gargoyle = "abacate"
 
-function get_zone_characteristics(zone) {
-	//Zone name
-	global.zone[0] = ds_list_find_value(global.zone_name, zone)
-	
-	//Isn't a main zone as default
-	global.zone[2] = false
-	
-	//Haven't walls as default
-	global.walls[2] = 0
-
-	switch (global.zone[0])
+///// ZONES INFO
+function get_obstacles_info(zone) {
+	switch (zone)
 	{
 		#region FIELDS AREA
 		case "Fields":
-			//Zone
-			global.zone[1] = 0 //Region
-			global.zone[2] = true //I'm the main zone
-			
 			//Obstacles
 			global.obstacles[0] = [obj_hawk, obj_bee, obj_well, obj_tree, obj_orc, obj_pigeon]
 			global.obstacles[1] = [.2, .3, .05, .15, .1, .2]
+			global.obstacles[2] = []
 			
 			global.simultaneous_pb_max = 4
 			
 			break
 
 		case "Orcs Outpost":
-			//Zone
-			global.zone[1] = 0 //Region
-			
 			//Obstacles
 			global.obstacles[0] = [obj_orc, obj_warrior_orc, obj_jumper_orc, obj_campfire, obj_wall_obstacles, obj_spider]
 			global.obstacles[1] = [.25, .3, .25, .085, .4, .175]
-
-			//Wall
-			//Wall frames
-			global.walls[0] = 0
-			global.walls[1] = 1
-
-			global.walls[2] = 10 //Chance create wall
-			global.walls[3] = 15 //Chance abort wall
 			
 			global.simultaneous_pb_max = 4
 			
 			break
 
 		case "Medieval City":
-			//Zone
-			global.zone[1] = 0 //Region
-			
 			//Obstacles
 			global.obstacles[0] = [obj_well, obj_knight, /*obj_catapult,*/ obj_archer, obj_crane, obj_tree, obj_pigeon]
 			global.obstacles[1] = [.13, .06, /*.13,*/ .35, .15, .0175, .275]
@@ -142,42 +120,24 @@ function get_zone_characteristics(zone) {
 
 		#region CAVES AREA
 		case "Caves":
-			//Zone
-			global.zone[1] = 1 //Region
-			global.zone[2] = true //I'm the main zone
-			
 			//Obstacles
 			global.obstacles[0] = [obj_stala, obj_brown_dragon, obj_bat, obj_screamer_bat, obj_spider]
-			global.obstacles[1] = [100, 0, 0, 0, 0]//[.4, .05, .275, .175, .175]
+			global.obstacles[1] = [.4, .05, .275, .175, .175]
 			
 			global.simultaneous_pb_max = 4
 			
 			break
 
 		case "Dungeon":
-			//Zone
-			global.zone[1] = 1 //Region
-			
 			//Obstacles
 			global.obstacles[0] = [obj_gargoyle, obj_bat, obj_spider, obj_skeleton, obj_thorns_trap, obj_saw, obj_fire_wizard]
 			global.obstacles[1] = [.2, .25, .175, .075, .43, 1.2, .02]
 			
 			global.simultaneous_pb_max = 4
 			
-			//Wall
-			//Wall frames
-			global.walls[0] = 0
-			global.walls[1] = 1
-
-			global.walls[2] = 20 //Chance create wall
-			global.walls[3] = 0//15 //Chance abort wall
-			
 			break
 
 		case "Volcano":
-			//Zone
-			global.zone[1] = 1 //Region
-			
 			//Obstacles
 			global.obstacles[0] = [obj_fire_wizard, obj_stala, obj_lava_stone_hole, obj_lava_golem, obj_flame_dragon, obj_lava_bat]
 			global.obstacles[1] = [.05, .0855, .0575, .05, .05, .1875]
@@ -190,10 +150,6 @@ function get_zone_characteristics(zone) {
 
 		#region DESERT AREA
 		case "Desert":
-			//Zone
-			global.zone[1] = 2 //Region
-			global.zone[2] = true //I'm the main zone
-			
 			//Obstacles
 			global.obstacles[0] = [obj_snake, obj_monster_cactus, obj_cactus, obj_desert_warrior, obj_hawk, obj_mummy]
 			global.obstacles[1] = [.2, .1, .5, .075, .2, .18]
@@ -203,14 +159,115 @@ function get_zone_characteristics(zone) {
 			break
 
 		case "Pyramid":
-			//Zone
-			global.zone[1] = 2 //Region
-			
 			//Obstacles
 			global.obstacles[0] = [obj_mummy, obj_spider, obj_scorpion, obj_tomb, obj_jar_monster, obj_saw]
 			global.obstacles[1] = [.175, .075, 1, .05, .1, .2]
 			
 			global.simultaneous_pb_max = 4
+			
+			break
+
+		case "Desert City":
+			//Obstacles
+			global.obstacles[0] = [obj_desert_warrior, obj_pigeon, obj_desert_mage, obj_palm_tree, obj_hawk]
+			global.obstacles[1] = [.085, .2, .066, 0/*.325*/, .15]
+			
+			global.simultaneous_pb_max = 4
+			
+			break
+
+		#endregion
+	}
+}
+
+function get_zone_info(zone) {
+	//Zone name
+	global.zones[0] = ds_list_find_value(global.zones_names, zone)
+	
+	///// DEFAULTS
+	//Not a main zone as default
+	global.zones[2] = false
+	
+	//No walls as default
+	global.walls[2] = 0
+	
+	///// CALLING INFO GET FUNCTIONS
+	get_obstacles_info(zone)
+	
+	///// ZONES UNIQUE CHARACTERISTICS
+	switch (zone)
+	{
+		#region FIELDS AREA
+		case "Fields":
+			//Zones
+			global.zones[1] = 0 //Region
+			global.zones[2] = true //I'm the main zone
+			
+			break
+
+		case "Orcs Outpost":
+			//zones
+			global.zones[1] = 0 //Region
+
+			//Wall
+			//Wall frames
+			global.walls[0] = 0
+			global.walls[1] = 1
+
+			global.walls[2] = 10 //Chance create wall
+			global.walls[3] = 15 //Chance abort wall
+			
+			break
+
+		case "Medieval City":
+			//zones
+			global.zones[1] = 0 //Region
+			
+			break
+			
+		#endregion
+
+		#region CAVES AREA
+		case "Caves":
+			//zones
+			global.zones[1] = 1 //Region
+			global.zones[2] = true //I'm the main zone
+			
+			break
+
+		case "Dungeon":
+			//zones
+			global.zones[1] = 1 //Region
+			
+			//Wall
+			//Wall frames
+			global.walls[0] = 0
+			global.walls[1] = 1
+
+			global.walls[2] = 20 //Chance create wall
+			global.walls[3] = 0//15 //Chance abort wall
+			
+			break
+
+		case "Volcano":
+			//zones
+			global.zones[1] = 1 //Region
+			
+			break
+
+		#endregion
+
+		#region DESERT AREA
+		case "Desert":
+			//zones
+			global.zones[1] = 2 //Region
+			global.zones[2] = true //I'm the main zone
+			
+			break
+
+		case "Pyramid":
+			//zones
+			global.zones[1] = 2 //Region
 
 			//Wall
 			//Wall frames
@@ -223,21 +280,16 @@ function get_zone_characteristics(zone) {
 			break
 
 		case "Desert City":
-			//Zone
-			global.zone[1] = 2 //Region
-			
-			//Obstacles
-			global.obstacles[0] = [obj_desert_warrior, obj_pigeon, obj_desert_mage, obj_palm_tree, obj_hawk]
-			global.obstacles[1] = [.085, .2, .066, 0/*.325*/, .15]
-			
-			global.simultaneous_pb_max = 4
+			//zones
+			global.zones[1] = 2 //Region
 			
 			break
 
 		#endregion
 	}
 }
-get_zone_characteristics(global.current_zone)
+get_zone_info(global.current_zone)
+
 #endregion
 
 //////////////////// DRAGONS, POWERUPS AND COINS ////////////////////
@@ -272,7 +324,7 @@ space_to_path_goal_average = 215
 space_to_path_goal_var = 90
 
 path_size_softness = .35
-path_size_average = 35
+path_size_average = 50
 path_size_var = 0//19
 space_to_path_size_max = 43
 
@@ -621,7 +673,7 @@ function obstacle_spawn(obs) {
 		#region Stala
 		case obj_stala:
 			var chance = random(100)
-			var ch_to_stala = 30
+			var ch_to_stala = 20
 			var near_p = -1
 	
 			var spr = spr_stala
@@ -635,16 +687,18 @@ function obstacle_spawn(obs) {
 				for (var i = 0; i < 2; i ++)
 				{
 					var near_p = nearest_path(global.spawn_pos_default, np_check_pos[i])
-					if (((chance > (i - 1) * ch_to_stala && chance < i * ch_to_stala) || chance > ch_to_stala * 2) &&
+					if (!(chance > ch_to_stala * i && chance < ch_to_stala * (i + 1)) &&
 					near_p != noone)
 					{
 						var py = path_y_from_x(near_p, global.spawn_pos_default)
-						var ps = path_size_average / 2
-						var spr = spr_stala
-					
-						var max_path_sep = 73
-						var spawn_y =	[clamp(random_range(py + ps, py + ps + max_path_sep) + sep_top, room_height - sep_top, room_height + sep_bottom),
-										clamp(random_range(py - ps - max_path_sep, py - ps) - sep_top, -sep_top, sep_bottom)]
+						
+						var min_sep = path_size_average / 1.75
+						var sep_var = 75
+						//var spawn_y =	[clamp(random_range(py + ps, py + ps + max_path_sep) + sep_top, room_height - sep_top, room_height + sep_bottom),
+						//				clamp(random_range(py - ps - max_path_sep, py - ps) - sep_top, -sep_top, sep_bottom)]
+						var spawn_y =	[clamp(py + min_sep + sep_top + random_range(0, sep_var), room_height, 100000),
+										clamp(py - min_sep - random_range(0, sep_var), 0, sep_top)]
+						
 						last_obs[0] = instance_create_layer(global.spawn_pos_default, spawn_y[i], "Instances_1", obj_stala)
 						last_obs[0].image_index = i
 					}

@@ -4,7 +4,7 @@
 event_inherited()
 
 //Speed
-spd = 6
+return_spd = 6
 hspd = -spd
 vspd = 0
 

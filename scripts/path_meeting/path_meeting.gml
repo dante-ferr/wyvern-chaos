@@ -21,14 +21,7 @@ function path_meeting(xx, yy, sep_top, sep_bottom, sep_right, sep_left) {
 					var xxx = xx + sep_right
 					break
 			}
-			
-			var pos = xxx - obj_run_general.timer_switch_hist_chunk
-			var x_index1 = floor(pos / global.path_hist_sep)
-			var x_index2 = ceil(pos / global.path_hist_sep)
-			
-			var py1 = ds_list_find_value(global.path_hist_y[i], x_index1)
-			var py2 = ds_list_find_value(global.path_hist_y[i], x_index2)
-			var py = lerp(py1, py2, xxx / global.path_hist_sep - x_index1)
+			var py = path_y_from_x(i, xxx - obj_run_general.timer_switch_hist_chunk)
 			
 			/*var x_index = round(xxx / global.path_hist_sep)
 			var py = ds_list_find_value(global.path_hist_y[i], x_index)*/

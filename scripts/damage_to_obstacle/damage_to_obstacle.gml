@@ -33,6 +33,10 @@ function damage_to_obstacle(shot_damage) {
 					push_obj(true, true, 1, ps, dire)
 				}
 			}
+			if (returner = true)
+			{
+				return_to_shooter = true
+			}
 		}
 	}
 	else target_hit = false
