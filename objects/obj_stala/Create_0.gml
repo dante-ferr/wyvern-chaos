@@ -15,18 +15,15 @@ image_spd_mult = 0
 set_pos = true
 bro_separation = random_range(-18, 9)*/
 
-var caves = ds_zone_find("Caves")
-var volcano = ds_zone_find("Volcano")
-
 //Stala type
 switch(global.current_zone)
 {
-	case caves:
+	case "Caves":
 		sprite_index = spr_stala
 		
 		break
 		
-	case volcano:
+	case "Volcano":
 		sprite_index = spr_volcano_stala
 		
 		break

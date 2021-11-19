@@ -31,6 +31,3 @@ circle_center_y = -1000
 
 //Path
 path_angle = 0
-
-//Room
-room_disappear_pos = - (circle_radius + sprite_width * 2)

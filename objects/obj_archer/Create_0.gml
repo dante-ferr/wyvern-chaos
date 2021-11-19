@@ -78,7 +78,7 @@ plane = 1
 
 //Attack
 attacked = false
-attack_x = room_width / 5 * 4 + instance_number(object_index) * 30
+attack_x = room_width / 8 * 7 + instance_number(object_index) * 30
 
 //Target
 target_y = global.floor_y[0]

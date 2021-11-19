@@ -1,3 +1,4 @@
+- Zones Grids
 X
 	The array X is for the zone inside "zones" ds list.
 		
@@ -16,6 +17,16 @@ Y
 	OBSTACLES
 	0 -> Obstacles objects list
 	1 -> Obstacles spawn chance
+	
+- global.enemy_drops
+X
+	Drop
+	
+Y
+	Drop Name
+	Drop Description
+	
+Obs: all items must follow the same order of spr_enemy_drops animation
 	
 Later, I will probably make a list with all zones variables.
 

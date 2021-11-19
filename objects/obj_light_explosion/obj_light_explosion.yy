@@ -28,7 +28,7 @@
   "overriddenProperties": [],
   "parent": {
     "name": "PARTICLES",
-    "path": "folders/Objects/OBSTACLE SYSTEM/PARTICLES.yy",
+    "path": "folders/Objects/PARTICLES.yy",
   },
   "resourceVersion": "1.0",
   "name": "obj_light_explosion",

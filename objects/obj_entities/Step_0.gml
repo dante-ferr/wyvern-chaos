@@ -6,7 +6,7 @@ event_inherited()
 //General speed
 if (following_dragon_hspeed = false)
 {
-	x += global.general_speed[0]
+	x += global.general_speed[plane]
 }
 
 //Ground

@@ -2,11 +2,11 @@
   "isDnD": false,
   "isCompatibility": false,
   "parent": {
-    "name": "Scripts",
-    "path": "folders/Scripts.yy",
+    "name": "OBSTACLES",
+    "path": "folders/Scripts/OBSTACLES.yy",
   },
   "resourceVersion": "1.0",
-  "name": "ds_zone_find",
+  "name": "get_obstacles_info",
   "tags": [],
   "resourceType": "GMScript",
 }

@@ -2,8 +2,8 @@
   "isDnD": false,
   "isCompatibility": false,
   "parent": {
-    "name": "Scripts",
-    "path": "folders/Scripts.yy",
+    "name": "INTERACTIONS",
+    "path": "folders/Scripts/INTERACTIONS.yy",
   },
   "resourceVersion": "1.0",
   "name": "damage_to_obstacle",

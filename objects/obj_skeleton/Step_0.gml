@@ -34,7 +34,7 @@ switch(state)
 			with (shot)
 			{
 				//Speed
-				attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, y - obj_dragon_dad.y, 50)
+				attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, y - obj_dragon_dad.y, .2)
 			}
 		}
 		

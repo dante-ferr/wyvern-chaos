@@ -13,7 +13,7 @@ state = "normal"
 run_spd = -1
 vspd = 0
 
-weight = .1
+weight = .05
 push_resistance = .2
 
 max_fall_pos = ystart + 5

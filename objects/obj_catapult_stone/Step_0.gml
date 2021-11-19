@@ -12,7 +12,7 @@ if (set_spd = true)
 	var dragon_xdist = obj_dragon_dad.const_x - x
 	var time_to_y_reach = abs(vspd / weight)
 	hspd = dragon_xdist / time_to_y_reach*/
-	attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, y - goal_y, 65)
+	attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, y - goal_y, .2)
 	//show_message(hspd)
 	//show_message(vspd)
 	

@@ -1,7 +1,7 @@
 event_inherited()
 fire_x = attack_x - 150
 
-target_spd = .03 * -global.general_speed[0]
+target_spd = .03 * -global.general_speed[1]
 
 //State machine
 switch(state)

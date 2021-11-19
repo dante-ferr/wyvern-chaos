@@ -12,7 +12,7 @@ if (set_target = true)
 	hspd = lengthdir_x(len, dir) - global.general_speed[0]
 	vspd = lengthdir_y(len, dir)*/
 	
-	attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, y - target_y - 10, 8)
+	attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, y - target_y - 10, .2)
 	set_target = false
 }
 

@@ -36,7 +36,7 @@ switch (state)
 				poi.attack_y = attack_y
 				with (poi)
 				{
-					attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, y - obj_dragon_dad.y - 9 * i, 10)
+					attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, y - obj_dragon_dad.y - 9 * i, .2)
 				}
 			}
 		}

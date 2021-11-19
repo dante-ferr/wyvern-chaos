@@ -74,6 +74,7 @@ if (timer_switch_hist_chunk < 0)
 for (var i = 0; i < ds_list_size(active_paths); i ++)
 {
 	var current_path = ds_list_find_value(active_paths, i)
+	var py = global.path_y[current_path]
 
 	//Path size
 	if (space_to_path_size[current_path] > 0)
@@ -99,7 +100,7 @@ for (var i = 0; i < ds_list_size(active_paths); i ++)
 	var room_path_max = global.floor_y[0] - path_radius
 	var path_goal_dist = (room_path_max - room_path_min) / path_goal_dist_var
 	
-	var time_to_path_goal = (path_goal_y[current_path] - global.path_y[current_path]) / space_to_path_goal_max[current_path] * abs(global.general_speed[0])
+	var time_to_path_goal = (path_goal_y[current_path] - py) / space_to_path_goal_max[current_path] * abs(global.general_speed[0])
 	if (merge_path[current_path] = noone)
 	{
 		if (space_to_path_goal[current_path] > 0)
@@ -123,7 +124,7 @@ for (var i = 0; i < ds_list_size(active_paths); i ++)
 						{
 							ds_list_add(active_paths, j)
 							paths[j] = true
-							global.path_y[j] = global.path_y[current_path]
+							global.path_y[j] = py
 							global.path_size[j] = global.path_size[current_path]
 							
 							break
@@ -143,11 +144,12 @@ for (var i = 0; i < ds_list_size(active_paths); i ++)
 			}
 			
 			//Determining path goal y
-			/*var rand_min = clamp(global.path_y[current_path] - path_goal_dist, room_path_min, room_path_max)
-			var rand_max = clamp(global.path_y[current_path] + path_goal_dist, room_path_min, room_path_max)*/
-
+			//var rand_min = clamp(global.path_y[current_path] - path_goal_dist, room_path_min, room_path_max)
+			//var rand_max = clamp(global.path_y[current_path] + path_goal_dist, room_path_min, room_path_max)
+			
 			path_goal_y[current_path] = random_range(room_path_min, room_path_max)
-			//path_goal_y[current_path] = clamp(random_range(0, room_width / 5 * 4), room_path_min, room_path_max)
+			
+			//path_goal_y[current_path] = clamp(random_range(py - path_goal_max_dist, py + path_goal_max_dist), room_path_min, room_path_max)
 		}
 	}
 	else

@@ -1,5 +1,30 @@
 randomize()
-                                                                                                                                                                                 
+
+/*var dir_start = 90
+var dir_end = 360
+
+var loop_times = 8
+for (var i = 0; i < loop_times; i ++)
+{
+	var dir = (360 / loop_times) * i
+	if (dir >= dir_start || dir <= dir_end)
+	{
+		var tiro_layer = "Balas_magas"
+		var spd = 0.5
+	
+		var dis = 25
+		var dir = (360 / loop_times) * i
+		var len_x = lengthdir_x(1, dir)
+		var len_y = lengthdir_y(1, dir)
+		var tiro = instance_create_layer(x + len_x * dis, y + len_y * dis, tiro_layer, obj_tiro_maga)
+	
+		tiro.hspeed = spd * len_x
+		tiro.vspeed = spd * len_y
+	
+		tiro.depth = layer_get_depth(tiro_layer) + (i % 2)
+	}
+}*/
+
 //End clearing
 function end_clearing()
 {
@@ -18,12 +43,13 @@ function end_clearing()
 }
 
 //Speed
-min_gspeed = -1.3
-max_gspeed = -4.2
+min_gspeed = -1.15
+max_gspeed = -3.75
 
 minu_to_max_spd = .1
 
-global.general_speed = [min_gspeed, -.75, -.2]
+global.layers_distance = [1, .9]
+global.general_speed = [min_gspeed, min_gspeed * global.layers_distance[1], -.2]
 global.general_speed_add = 0
 gs_add = (max_gspeed - min_gspeed) / (minu_to_max_spd * 60 * room_speed)
 
@@ -60,139 +86,44 @@ for (var i = 0; i < joy_num; i ++)
 #endregion
 
 //////////////////// ZONES ////////////////////
-#region zones
+#region Zones
 
-global.current_zone = "Medieval City"
+global.current_zone = "Volcano"
 
-global.zones_names = ["Fields", "Orcs Outpost", "Medieval City", "Caves", "Dungeon", "Volcano",
-"Desert", "Pyramid", "Desert City"]
+global.zones_names = ds_list_create()
+ds_list_add(global.zones_names, "Fields", "Orcs Outpost", "Medieval City", "Caves", "Dungeon", "Volcano",
+"Desert", "Pyramid", "Desert City")
 
-global.zones = ds_grid_create(array_length(zones_names), 8)
-for (var i = 0; i < array_length(zones_names); i ++)
-{
-	global.zones[# i, 0] = zones_names[i]
-}
+//global.zones = ds_grid_create(array_length(global.zones_names), 8)
 
 //Walls
 global.walls = array_create(4, -1)//ds_grid_create(zones_number, 4)
 
-//Obstacles
-global.obstacles = array_create(2, -1)//ds_grid_create(zones_number, 2)
-global.simultaneous_pb_max = 0
-global.simultaneous_pb = 0
-
-obj_gargoyle = "abacate"
+obstacle_single_test = obj_lava_golem
 
 ///// ZONES INFO
-function get_obstacles_info(zone) {
-	switch (zone)
-	{
-		#region FIELDS AREA
-		case "Fields":
-			//Obstacles
-			global.obstacles[0] = [obj_hawk, obj_bee, obj_well, obj_tree, obj_orc, obj_pigeon]
-			global.obstacles[1] = [.2, .3, .05, .15, .1, .2]
-			global.obstacles[2] = []
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-
-		case "Orcs Outpost":
-			//Obstacles
-			global.obstacles[0] = [obj_orc, obj_warrior_orc, obj_jumper_orc, obj_campfire, obj_wall_obstacles, obj_spider]
-			global.obstacles[1] = [.25, .3, .25, .085, .4, .175]
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-
-		case "Medieval City":
-			//Obstacles
-			global.obstacles[0] = [obj_well, obj_knight, /*obj_catapult,*/ obj_archer, obj_crane, obj_tree, obj_pigeon]
-			global.obstacles[1] = [.13, .06, /*.13,*/ .35, .15, .0175, .275]
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-			
-		#endregion
-
-		#region CAVES AREA
-		case "Caves":
-			//Obstacles
-			global.obstacles[0] = [obj_stala, obj_brown_dragon, obj_bat, obj_screamer_bat, obj_spider]
-			global.obstacles[1] = [.4, .05, .275, .175, .175]
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-
-		case "Dungeon":
-			//Obstacles
-			global.obstacles[0] = [obj_gargoyle, obj_bat, obj_spider, obj_skeleton, obj_thorns_trap, obj_saw, obj_fire_wizard]
-			global.obstacles[1] = [.2, .25, .175, .075, .43, 1.2, .02]
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-
-		case "Volcano":
-			//Obstacles
-			global.obstacles[0] = [obj_fire_wizard, obj_stala, obj_lava_stone_hole, obj_lava_golem, obj_flame_dragon, obj_lava_bat]
-			global.obstacles[1] = [.05, .0855, .0575, .05, .05, .1875]
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-
-		#endregion
-
-		#region DESERT AREA
-		case "Desert":
-			//Obstacles
-			global.obstacles[0] = [obj_snake, obj_monster_cactus, obj_cactus, obj_desert_warrior, obj_hawk, obj_mummy]
-			global.obstacles[1] = [.2, .1, .5, .075, .2, .18]
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-
-		case "Pyramid":
-			//Obstacles
-			global.obstacles[0] = [obj_mummy, obj_spider, obj_scorpion, obj_tomb, obj_jar_monster, obj_saw]
-			global.obstacles[1] = [.175, .075, 1, .05, .1, .2]
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-
-		case "Desert City":
-			//Obstacles
-			global.obstacles[0] = [obj_desert_warrior, obj_pigeon, obj_desert_mage, obj_palm_tree, obj_hawk]
-			global.obstacles[1] = [.085, .2, .066, 0/*.325*/, .15]
-			
-			global.simultaneous_pb_max = 4
-			
-			break
-
-		#endregion
-	}
-}
-
 function get_zone_info(zone) {
 	//Zone name
-	global.zones[0] = ds_list_find_value(global.zones_names, zone)
+	global.zones[0] = ds_list_find_index(global.zones_names, zone)
 	
 	///// DEFAULTS
 	//Not a main zone as default
-	global.zones[2] = false
+	global.zones[1] = false
 	
 	//No walls as default
 	global.walls[2] = 0
 	
-	///// CALLING INFO GET FUNCTIONS
+	///// CALLING INFO FUNCTIONS
 	get_obstacles_info(zone)
+	
+	if (obstacle_single_test != noone)
+	{
+		for (var i = 0; i < array_length(global.obstacles[1]); i ++)
+		{
+			if (global.obstacles[0][i] = obstacle_single_test) global.obstacles[1][i] = 100
+			else global.obstacles[1][i] = 0
+		}
+	}
 	
 	///// ZONES UNIQUE CHARACTERISTICS
 	switch (zone)
@@ -206,7 +137,7 @@ function get_zone_info(zone) {
 			break
 
 		case "Orcs Outpost":
-			//zones
+			//Zones
 			global.zones[1] = 0 //Region
 
 			//Wall
@@ -318,10 +249,11 @@ global.path_x = room_width + 450
 global.spawn_pos_default = room_width + 200
 
 //Path y and path size
+path_goal_max_dist = room_height / 2.5
 path_goal_dist_var = 2
-path_softness = .1
-space_to_path_goal_average = 215
-space_to_path_goal_var = 90
+path_softness = 1//.1
+space_to_path_goal_average = 100
+space_to_path_goal_var = 30
 
 path_size_softness = .35
 path_size_average = 50
@@ -376,6 +308,10 @@ for (var i = 0; i < global.max_paths; i ++)
 }
 
 #endregion
+
+////////// PATH
+//Path history
+instance_create_layer(x, y, "Path", obj_path)
 #endregion
 
 ////////// WALLS
@@ -526,7 +462,7 @@ function wall_obs(obs) {
 	}
 }
 
-function static_obs(obs, obs_y) {		
+function static_obs(obs, obs_y) {
 	sprite_sep(object_get_sprite(obs), true, 0, 0, 0, 1)
 	var spawn_x = room_width + sep_left
 	
@@ -584,7 +520,7 @@ function obstacle_spawn(obs) {
 			}
 			break
 		#endregion
-		
+
 		#region Warrior Orc
 		case obj_warrior_orc:
 			var spr = spr_warrior_orc
@@ -633,27 +569,73 @@ function obstacle_spawn(obs) {
 		#region Crane
 		case obj_crane:
 			//Some crane rope characteristics
-			var cr_block_rope_sep = -5
-			sprite_sep(spr_crane, true, 0, 0, 0, 1)
-	
+			var cr_block_rope_sep = 0//-5
+			sprite_sep(spr_crane, true, 0, 0, 1, 1)
+		
 			//Spawn position
 			var crane_spawn_y = 0
 			var spawn_x = room_width + sep_left
+			var spawn_y = 0
+			
 			var sy_start = crane_spawn_y + 20
-			var sy_end = crane_spawn_y + sprite_get_height(spr_crane) - (sprite_get_bbox_bottom(spr_crane_blocks) - sprite_get_yoffset(spr_crane_blocks))
+			var sy_end = global.floor_y[0] - 40//crane_spawn_y + sprite_get_height(spr_crane) - (sprite_get_bbox_bottom(spr_crane_blocks) - sprite_get_yoffset(spr_crane_blocks))
 			var available_space = obs_psl(spawn_x, spr_crane_blocks, sy_start, sy_end)
-			if (available_space != noone/* && square_collision(spawn_x, crane_spawn_y, sep_top, sep_bottom, sep_right, sep_left, obj_crane) = false*/)
+			if (available_space != noone && square_collision(spawn_x, spawn_y, 0, 10, 60, 60, obj_crane) = noone)
 			{
-				var spawn_y = random_range(sy_start + 5, sy_end - 5)
-		
-				//Creating objects and inserting information inside them
-				var crane = instance_create_layer(spawn_x, crane_spawn_y, "Instances", obj_crane) //Creating crane
-				var rope = instance_create_layer(spawn_x, y, "Instances_1", obj_crane_rope) //Creating rope
-				rope.block_rope_sep = cr_block_rope_sep
-				rope.sy_start = sy_start
-				rope.sy_end = sy_end
-				crane.rope = rope
-				rope.tip_y = spawn_y - cr_block_rope_sep
+				/////Trying to set a start speed
+				//Some info
+				var max_spd = 4 * (1 / abs(global.general_speed[0]))
+				
+				var ps_number = 20
+				var cr_rope_tip_y = random_range(sy_start + 5, sy_end - 5) - cr_block_rope_sep
+				var r_max = max_spd / 2
+				var r_add = max_spd / ps_number
+				
+				sprite_sep(object_get_sprite(global.current_dragon), 1, 0, 1, 0, 1)
+				var dragon_contact_x = [obj_dragon_dad.const_x + sep_right, obj_dragon_dad.const_x - sep_left]
+				
+				sprite_sep(spr_crane_blocks, 1, 1, 1, 0, 1)
+				var my_contact_x = [spawn_x - sep_left, spawn_x + sep_right]
+				
+				var frames_to_contact_x
+				for (var i = 0; i < 2; i ++) frames_to_contact_x[i] = dist_to_frames(my_contact_x[i] - dragon_contact_x[i], 0)
+				
+				var pos_spd = ds_list_create()
+				for (var i = -r_max; i < r_max + r_add; i += r_add) //Checking each speed possibility
+				{
+					var spd_add = true
+					for (var j = 0; j < 2; j ++) //Checking horizontal collision borders
+					{
+						//Calculating future y with frames_to_contact_x and checking contact with path
+						var future_y = clamp(cr_rope_tip_y + (i * frames_to_contact_x[j]), sy_start, sy_end)
+						if (path_meeting(spawn_x, future_y, sep_top, sep_bottom, sep_right, sep_left))
+						{
+							spd_add = false
+						}
+					}
+					if (spd_add = true && !ds_list_find_index(pos_spd, i)) ds_list_add(pos_spd, i)
+				}
+				
+				var list_size = ds_list_size(pos_spd)
+				if (list_size > 0)
+				{
+					//Creating objects and inserting information inside them
+					var crane = instance_create_layer(spawn_x, crane_spawn_y, "Instances", obj_crane) //Creating crane
+					var rope = instance_create_layer(spawn_x, crane_spawn_y , "Instances_1", obj_crane_rope) //Creating rope
+					last_obs[0] = crane
+					crane.rope = rope
+					
+					rope.block_rope_sep = cr_block_rope_sep
+					rope.sy_start = sy_start
+					rope.sy_end = sy_end
+					rope.tip_y = cr_rope_tip_y
+					
+					var list_spd = ds_list_find_value(pos_spd, irandom(list_size - 1))
+					rope.spd = list_spd
+				}
+				ds_list_destroy(pos_spd)
+	
+				set_speed = false
 			}
 			break
 		#endregion
@@ -692,7 +674,8 @@ function obstacle_spawn(obs) {
 					{
 						var py = path_y_from_x(near_p, global.spawn_pos_default)
 						
-						var min_sep = path_size_average / 1.75
+						var ps = path_size_average
+						var min_sep = ps / 1.6
 						var sep_var = 75
 						//var spawn_y =	[clamp(random_range(py + ps, py + ps + max_path_sep) + sep_top, room_height - sep_top, room_height + sep_bottom),
 						//				clamp(random_range(py - ps - max_path_sep, py - ps) - sep_top, -sep_top, sep_bottom)]
@@ -715,15 +698,15 @@ function obstacle_spawn(obs) {
 	
 			var spr = spr_thorns_trap
 			sprite_sep(spr, false, 1, 1, 1, 1)
-			var block_sep_top = 23
-			var block_sep_bottom = 0
+			var block_sep_top = 0
+			var block_sep_bottom = 23
 			var block_sep_right = sep_right
 			var block_sep_left = sep_left
-	
+			
 			//Checking obstacle collision and path collision with blocks
 			if (square_collision(spawn_x, spawn_y, sep_top, sep_bottom, sep_right, sep_left, obj_obstacles_dad) = noone &&
 			(instance_exists(last_saw) = false || last_saw.x < spawn_x - sep_left - last_saw.circle_radius - sprite_get_width(spr_saw)) &&
-			path_meeting(spawn_x, spawn_y - sprite_get_height(spr) + block_sep_top, block_sep_top, block_sep_bottom, block_sep_right, block_sep_left) = false &&
+			path_meeting(spawn_x, spawn_y - sprite_get_height(spr), block_sep_top, block_sep_bottom, block_sep_right, block_sep_left) = false &&
 			wall_collision(spawn_x, sep_right, sep_left) = true)
 			{
 				var tt_timer_thorns_max = 110
@@ -733,38 +716,40 @@ function obstacle_spawn(obs) {
 				var space_to_aend = (((-global.general_speed[0] + end_spd) * f_to_end) / 2)
 				//show_debug_message(f_to_end)*/
 				var spr = object_get_sprite(global.current_dragon)
-				var dragon_x = [obj_dragon_dad.const_x + (sprite_get_bbox_right(spr) - sprite_get_xoffset(spr))/* + space_to_aend*/ + 20,
-								obj_dragon_dad.const_x - (sprite_get_xoffset(spr) - sprite_get_bbox_left(spr))/* - space_to_aend*/ - 20]
+				var my_x = [spawn_x - sep_left, spawn_x + sep_right]
+				var dragon_x = [obj_dragon_dad.const_x + (sprite_get_bbox_right(spr) - sprite_get_xoffset(spr)) + 5,
+								obj_dragon_dad.const_x - (sprite_get_xoffset(spr) - sprite_get_bbox_left(spr)) - 5]
 			
 				//Getting possible timer thorns
 				var max_div = 3
 				var possible_tt = ds_list_create()
-				for (var i = 0; i < tt_timer_thorns_max / max_div; i ++)
+				for (var j = 0; j < 2; j ++)
 				{
-					var ptt_add = true
-					for (var j = 0; j < 2; j ++)
+					if (path_meeting(spawn_x, spawn_y - (sprite_get_height(spr_thorns_trap) * j), sep_top, sep_bottom, sep_right, sep_left) = true)
 					{
-						for (var k = 0; k < 2; k ++)
+						for (var i = 0; i < tt_timer_thorns_max / max_div; i ++)
 						{
-							var steps_to_dragon = dist_to_frames(spawn_x - dragon_x[k], 0)
-							if (path_meeting(spawn_x, spawn_y - (sprite_get_height(spr_thorns_trap) * j), sep_top, sep_bottom, sep_right, sep_left) = true)
+							var tt = i * max_div
+							var ptt_add = true
+					
+							for (var k = 0; k < 2; k ++)
 							{
-								var tt_timer = i * max_div + (j * (tt_timer_thorns_max / 2))
-								var ttad = tt_timer + steps_to_dragon
+								var steps_to_dragon = dist_to_frames(my_x[k] - dragon_x[k], 0)
+							
+								var ttad = tt + (j * (tt_timer_thorns_max / 2)) + steps_to_dragon
 								var tt_at_dragon = ttad - floor(ttad / tt_timer_thorns_max) * tt_timer_thorns_max
 								//Checking collision with path while the thorns are activated and at dragon_x
 								//show_debug_message(j)
 								if (tt_at_dragon >= tt_timer_thorns_max / 2)
 								{
 									ptt_add = false
-									break
 								}
 							}
+							if (ptt_add = true)
+							{
+								ds_list_add(possible_tt, tt)
+							}
 						}
-					}
-					if (ptt_add = true)
-					{
-						ds_list_add(possible_tt, i * max_div)
 					}
 				}
 		
@@ -848,14 +833,8 @@ function obstacle_spawn(obs) {
 											//obj_dragon_dad.const_x - (sprite_get_xoffset(spr) - sprite_get_bbox_left(spr))]
 							var dist = saw_x[k] - dragon_x[k]
 							var fto_dragon
-							if (global.general_speed[0] > max_gspeed)
-							{
-								fto_dragon = dist_to_frames(dist, 0)
-							}
-							else
-							{
-								fto_dragon = dist / -global.general_speed[0]
-							}
+							if (global.general_speed[0] > max_gspeed) fto_dragon = dist_to_frames(dist, 0)
+							else fto_dragon = dist / -global.general_speed[0]
 					
 							var future_angle = s_circle_angle + (i * fto_dragon)
 					
@@ -885,14 +864,15 @@ function obstacle_spawn(obs) {
 					var xx = s_circle_center_x + lengthdir_x(s_circle_radius, s_circle_angle)
 					var yy = s_circle_center_y + lengthdir_y(s_circle_radius, s_circle_angle)
 			
-					last_obs[0] = instance_create_layer(xx, yy, "Instances_1", obj_saw)
-					last_obs[0].circle_radius = s_circle_radius
-					last_obs[0].circle_angle = s_circle_angle
-					last_obs[0].circle_center_x = s_circle_center_x
-					last_obs[0].circle_center_y = s_circle_center_y
-					last_obs[0].spd = ds_list_find_value(possible_spd, irandom(list_size - 1))
+					var saw = instance_create_layer(xx, yy, "Instances_1", obj_saw)
+					last_obs[0] = saw
+					saw.circle_radius = s_circle_radius
+					saw.circle_angle = s_circle_angle
+					saw.circle_center_x = s_circle_center_x
+					saw.circle_center_y = s_circle_center_y
+					saw.spd = ds_list_find_value(possible_spd, irandom(list_size - 1))
 			
-					last_saw = last_obs[0]
+					last_saw = saw
 				}
 				ds_list_destroy(possible_spd)
 				ds_list_destroy(px_inside_border)
@@ -1145,10 +1125,9 @@ function obstacle_spawn(obs) {
 		#endregion
 		#endregion
 		
-		
 		#region Common Obstacles
 		#region Obs With Hspd
-			case obj_bee: case obj_pigeon: case obj_bat: case obj_gargoyle:
+			case obj_bee: case obj_pigeon: case obj_bat:// case obj_gargoyle:
 				obs_with_hspd(obs, -1)
 				break
 		#endregion
@@ -1419,3 +1398,19 @@ function obs_spawn()
 		last_obs[0] = instance_create_layer(spawn_x, global.floor_y[0], "Instances", obs)
 	}
 }*/
+
+for (var i = 0; i < global.max_paths; i ++)
+{
+	reset_path(i)
+	reset_path_hist(i)
+}
+clear_wall_existence()
+
+ds_list_clear(obs_possible_spawn_locations)
+
+if (surface_exists(global.path_surface))
+{
+	surface_set_target(global.path_surface)
+	draw_clear_alpha(c_black, 0)
+	surface_reset_target()
+}

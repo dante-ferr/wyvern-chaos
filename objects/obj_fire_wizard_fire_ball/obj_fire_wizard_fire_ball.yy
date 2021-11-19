@@ -7,7 +7,10 @@
   "visible": true,
   "spriteMaskId": null,
   "persistent": false,
-  "parentObjectId": null,
+  "parentObjectId": {
+    "name": "obj_obstacles_dad",
+    "path": "objects/obj_obstacles_dad/obj_obstacles_dad.yy",
+  },
   "physicsObject": false,
   "physicsSensor": false,
   "physicsShape": 1,

@@ -4,7 +4,7 @@
 event_inherited()
 
 //Speed
-spd = 12
+spd = 6
 set_spd = true
 
 //Image

@@ -4,7 +4,7 @@
     "path": "folders/Notes.yy",
   },
   "resourceVersion": "1.1",
-  "name": "zones_grids",
+  "name": "grids_notes",
   "tags": [],
   "resourceType": "GMNotes",
 }

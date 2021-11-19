@@ -24,7 +24,7 @@ if (surface_exists(global.path_surface))
 					show_message(x2)
 					show_message(y1)
 					show_message(y2)*/
-			
+					
 					draw_line_width_color(x1, y1, x2, y2, ps, c_white, c_white)
 					draw_circle(x1, y1, ps / 2, false)
 				}

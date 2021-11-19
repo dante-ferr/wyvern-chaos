@@ -3,11 +3,11 @@ function frame_check(frame){
 	//{
 		if (frame = a_end)
 		{
-			return image_index >= frame - frame_add && image_index <= frame
+			return image_index > frame - frame_add && image_index <= frame
 		}
 		else
 		{
-			return image_index >= frame && image_index < frame + frame_add
+			return image_index > frame && image_index <= frame + frame_add
 		}
 	//}
 }

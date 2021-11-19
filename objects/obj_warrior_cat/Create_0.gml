@@ -42,7 +42,7 @@ function w_cat_attack_state() {
 	//Speed
 	var d_ydist = y - obj_dragon_dad.y
 	d_ydist = clamp(d_ydist, 30, y)
-	attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, d_ydist, "auto")
+	attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, d_ydist, .2)
 	
 	//Image
 	a_start = 6

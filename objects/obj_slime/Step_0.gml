@@ -25,7 +25,7 @@ switch(state)
 				var d_ydist = y - clamp(obj_dragon_dad.y, min_jump_height, 1000)
 				d_ydist = clamp(d_ydist, 30, y)
 				attacked = true
-				attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, d_ydist, 50)
+				attack_jump_start_speed_with_weight(obj_dragon_dad.const_x - x, d_ydist, .2)
 				slime_jump_state()
 			}
 		}

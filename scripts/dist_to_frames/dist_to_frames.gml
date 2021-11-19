@@ -7,15 +7,9 @@ function dist_to_frames(dist, spd){
 	while (fut_distance < dist)
 	{
 		fut_distance += abs(fut_g_spd + spd)
-		if (fut_g_spd > obj_run_general.max_gspeed)
-		{ 
-			fut_g_spd += global.general_speed_add
-		}
-		if (fut_g_spd <= obj_run_general.max_gspeed)
-		{
-			fut_g_spd = obj_run_general.max_gspeed
-		}
-			
+		if (fut_g_spd > obj_run_general.max_gspeed) fut_g_spd += global.general_speed_add
+		if (fut_g_spd <= obj_run_general.max_gspeed) fut_g_spd = obj_run_general.max_gspeed
+		
 		fut_frames ++
 	}
 		

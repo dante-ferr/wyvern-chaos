@@ -4,7 +4,7 @@
 event_inherited()
 
 //Image
-image_spd = 6.666
+image_spd = 5
 //if (global.general_speed_add = 0) image_blend = c_blue
 
 //Thorns
