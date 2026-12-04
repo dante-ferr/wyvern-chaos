@@ -2,6 +2,11 @@
 
 ![Wyler flight cycle](docs/wyler_fly.gif)
 
+> **Status: abandoned, unfinished.** A large solo project Dante started in 2021
+> and later abandoned. It is **not a game-jam entry**, was **never published**
+> (no GameJolt/itch.io page, no release build) and is **not playable online** —
+> to run it, open the project in GameMaker (see below).
+
 ## How to run
 
 This is a **GameMaker Studio 2.3** project (`Wyvern Chaos_2.yyp`). GameMaker games
@@ -80,6 +85,15 @@ Every frame of `spr_wyler` (flapping, gliding, attacks, damage):
 | Earlier local prototype ("Wyvern Chaos Old", not in this repo) | single commit "Versão 1", 2021-07-08, saved with IDE 2.3.3.574 |
 | `MetaData.IDEVersion` in `Wyvern Chaos_2.yyp` | 2.3.6.595 (GameMaker Studio 2.3.6, a late-2021 release) |
 | GameJolt | Not published (the developer profile lists other games only) |
+
+## History (pre-AI project)
+
+Developed in 2021 (roughly July – November: the GitHub repository dates from
+2021-07-08 and the git history runs 2021-11-03 → 2021-11-19), when Dante was
+15–16 years old, before he entered high school (IFBA Campus Seabra, Técnico em
+Informática integrado, 2022). He had started programming on 21 November 2018
+with a GameMaker course. All code here predates AI coding assistants
+(ChatGPT launched on 30 November 2022).
 
 ## Project layout
 
